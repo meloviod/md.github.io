@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MechEngineer Pro (Машиностроитель Pro)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --amber: #f59e0b;
+      --border: rgba(148, 163, 184, 0.2);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+    }
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      color: var(--accent);
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      margin-left: 6px;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+    h2 {
+      font-size: 1.15rem;
+      color: var(--amber);
+      margin-top: 22px;
+      margin-bottom: 8px;
+    }
+    p, li { color: #cbd5e1; }
+    a { color: var(--accent); }
+    .section { display: none; }
+    .section.active { display: block; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>MechEngineer Pro — Privacy Policy</h1>
+      <div class="lang-switch">
+        <button id="btn-ru" class="active" onclick="setLang('ru')">RU</button>
+        <button id="btn-uk" onclick="setLang('uk')">UK</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <!-- RUSSIAN -->
+    <div id="sec-ru" class="section active">
+      <p><strong>Дата вступления в силу:</strong> 15 ноября 2026 г.</p>
+      <p>Настоящая Политика конфиденциальности описывает порядок обработки данных в мобильном приложении <strong>«Машиностроитель Pro» (MechEngineer Pro)</strong>.</p>
+
+      <h2>1. Автономная работа и отсутствие сбора личных данных</h2>
+      <p>Приложение создано для автономной работы в цеху и конструкторском бюро. Все инженерные базы данных (допуски и посадки ГОСТ 25346-2013, резьбы и свёрла, марочник сталей и сплавов, пресеты режимов резания) хранятся локально на устройстве. Мы <strong>не собираем, не храним и не передаём</strong> ваше имя, адрес электронной почты, геолокацию, список контактов или инженерные расчёты.</p>
+
+      <h2>2. Локальные настройки устройства</h2>
+      <p>Приложение сохраняет на устройстве (в <code>SharedPreferences</code>) только технические настройки: выбранную тему (тёмная/светлая), язык интерфейса (RU/UK/EN), список избранных марок сталей и статус покупки отключения рекламы.</p>
+
+      <h2>3. Сторонние сервисы: Google AdMob и Google Play Billing</h2>
+      <ul>
+        <li><strong>Google AdMob:</strong> в бесплатной рекламной конфигурации используется рекламный SDK Google Mobile Ads для показа нижнего баннера. AdMob может использовать рекламный идентификатор устройства (Advertising ID) для показа и измерения эффективности рекламы в соответствии с <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Политикой конфиденциальности Google</a>.</li>
+        <li><strong>Google Play Billing:</strong> разовая покупка отключения рекламы и активации PRO обрабатывается исключительно через защищённую платёжную систему Google Play. Разработчик не получает и не хранит данные ваших банковских карт.</li>
+        <li><strong>Определение валюты:</strong> для корректного отображения локальной цены приложение может считывать двухбуквенный код страны SIM-карты (<code>simCountryIso</code>) локально на устройстве без отправки куда-либо.</li>
+      </ul>
+
+      <h2>4. Дети и конфиденциальность</h2>
+      <p>Приложение предназначено для специалистов машиностроения, инженеров, технологов, операторов ЧПУ и студентов технических вузов и не направлено на сбор данных у детей младше 13 лет.</p>
+
+      <h2>5. Контакты</h2>
+      <p>По всем вопросам конфиденциальности обращайтесь по адресу: <a href="mailto:support@mechengineerpro.app">support@mechengineerpro.app</a></p>
+    </div>
+
+    <!-- UKRAINIAN -->
+    <div id="sec-uk" class="section">
+      <p><strong>Дата набрання чинності:</strong> 15 листопада 2026 р.</p>
+      <p>Ця Політика конфіденційності описує порядок обробки даних у мобільному застосунку <strong>«Машинобудівник Pro» (MechEngineer Pro)</strong>.</p>
+
+      <h2>1. Автономна робота та відсутність збору особистих даних</h2>
+      <p>Застосунок створений для автономної роботи в цеху та конструкторському бюро. Усі інженерні бази даних (допуски та посадки ГОСТ 25346-2013 / ISO 286, різьби та свердла, марочник сталей і сплавів, пресети режимів різання) зберігаються локально на пристрої. Ми <strong>не збираємо, не зберігаємо і не передаємо</strong> ваше ім'я, електронну пошту, геолокацію або результати розрахунків.</p>
+
+      <h2>2. Локальні налаштування пристрою</h2>
+      <p>Застосунок зберігає локально (у <code>SharedPreferences</code>) лише технічні налаштування: тему оформлення, мову інтерфейсу (RU/UK/EN), обрані марки сталей та статус придбання вимкнення реклами.</p>
+
+      <h2>3. Сторонні сервіси: Google AdMob та Google Play Billing</h2>
+      <ul>
+        <li><strong>Google AdMob:</strong> для показу нижнього рекламного банера використовується Google Mobile Ads SDK. AdMob може використовувати рекламний ідентифікатор пристрою (Advertising ID) відповідно до <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Політики конфіденційності Google</a>.</li>
+        <li><strong>Google Play Billing:</strong> разова покупка вимкнення реклами та активації PRO обробляється виключно через Google Play. Розробник не має доступу до даних платіжних карток.</li>
+        <li><strong>Визначення валюти:</strong> код країни SIM-карти (<code>simCountryIso</code>) зчитується виключно локально для відображення зрозумілої валюти.</li>
+      </ul>
+
+      <h2>4. Контакти</h2>
+      <p>З усіх питань конфіденційності звертайтеся на електронну пошту: <a href="mailto:support@mechengineerpro.app">support@mechengineerpro.app</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="sec-en" class="section">
+      <p><strong>Effective Date:</strong> November 15, 2026</p>
+      <p>This Privacy Policy explains how <strong>MechEngineer Pro</strong> handles information when you use our mobile application.</p>
+
+      <h2>1. 100% Offline Engineering Data & Zero Personal Data Collection</h2>
+      <p>MechEngineer Pro is built to work offline on the shop floor and in design offices. All engineering tables (ISO 286 / GOST 25346 tolerances and fits, thread & tap drill standards, steel/alloy grades, and CNC cutting presets) are stored locally on your device. We <strong>do not collect, store, or transmit</strong> your name, email, location, contacts, or calculation inputs.</p>
+
+      <h2>2. Local App Preferences</h2>
+      <p>The app stores only technical preferences locally in <code>SharedPreferences</code>: theme selection (dark/light), interface language (EN/RU/UK), favorite steel grades, and ad-removal purchase status.</p>
+
+      <h2>3. Third-Party Services: Google AdMob & Google Play Billing</h2>
+      <ul>
+        <li><strong>Google AdMob:</strong> The app uses Google Mobile Ads SDK to display a bottom banner ad until removed. AdMob may use the device Advertising ID in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+        <li><strong>Google Play Billing:</strong> One-time ad removal and PRO unlock purchases are processed securely by Google Play. We never access or store your payment card information.</li>
+        <li><strong>SIM Currency Display:</strong> The app may read the two-letter SIM country code (<code>simCountryIso</code>) locally on-device solely to display localized pricing.</li>
+      </ul>
+
+      <h2>4. Contact Us</h2>
+      <p>If you have any questions regarding this Privacy Policy, please contact: <a href="mailto:support@mechengineerpro.app">support@mechengineerpro.app</a></p>
+    </div>
+
+    <div class="footer">
+      MechEngineer Pro • Offline CNC & Mechanical Engineering Handbook
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      ['ru', 'uk', 'en'].forEach(function(l) {
+        document.getElementById('sec-' + l).classList.toggle('active', l === lang);
+        document.getElementById('btn-' + l).classList.toggle('active', l === lang);
+      });
+    }
+  </script>
+</body>
+</html>

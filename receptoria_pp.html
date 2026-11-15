@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности — Рецептория (Receptoria)</title>
+    <style>
+        :root {
+            --primary: #FF6B4A;
+            --primary-dark: #E85535;
+            --bg: #FDFBF7;
+            --surface: #FFFFFF;
+            --text: #2D3142;
+            --text-secondary: #6B7280;
+            --border: #E5E7EB;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--surface);
+            border-radius: 20px;
+            padding: 40px 32px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+        .logo-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            font-weight: 800;
+            font-size: 20px;
+            padding: 8px 18px;
+            border-radius: 30px;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+        .date {
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--primary-dark);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        p, li {
+            color: #374151;
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .card {
+            background: #F9FAFB;
+            border-left: 4px solid var(--primary);
+            padding: 16px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 16px 0;
+        }
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .lang-btn {
+            background: #F3F4F6;
+            border: 1px solid #D1D5DB;
+            padding: 6px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            color: #4B5563;
+            text-decoration: none;
+            display: inline-block;
+            margin-left: 6px;
+        }
+        .lang-btn.active {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="logo-badge">🍳 РЕЦЕПТОРИЯ / RECEPTORIA</div>
+        <h1>Политика конфиденциальности</h1>
+        <p class="date">Дата вступления в силу: 15 ноября 2026 г. | Последнее обновление: ноябрь 2026 г.</p>
+    </div>
+
+    <div class="card">
+        <strong>Краткое резюме:</strong> Приложение <strong>«Рецептория» (Receptoria)</strong> уважает вашу конфиденциальность. Мы <strong>не собираем</strong> ваши персональные паспортные данные, контакты телефонной книги, геолокацию или конфиденциальные файлы. Ваша кулинарная книга, список покупок и избранное хранятся непосредственно на вашем устройстве.
+    </div>
+
+    <h2>1. Общие положения</h2>
+    <p>Настоящая Политика конфиденциальности регулирует порядок обработки и защиты персональной информации пользователей мобильного приложения <strong>«Рецептория»</strong> (далее — «Приложение»). Используя Приложение, вы подтверждаете согласие с условиями настоящей Политики.</p>
+
+    <h2>2. Какие данные мы обрабатываем</h2>
+    <p>Мы минимизируем сбор данных в соответствии с требованиями Google Play Developer Policy, GDPR и CCPA:</p>
+    <ul>
+        <li><strong>Локальные данные на устройстве (Offline-First):</strong> Ваши избранные рецепты, список покупок, созданные вами рецепты и настройки порций сохраняются локально во внутренней изолированной памяти вашего устройства и не передаются третьим лицам.</li>
+        <li><strong>Данные сообщества (по желанию):</strong> Если вы добровольно публикуете рецепт или оставляете комментарий, передаются только имя автора (псевдоним), текст комментария и прикрепленное вами фото блюда.</li>
+        <li><strong>Технические идентификаторы:</strong> Случайный анонимный UUID пользователя для синхронизации лайков и избранных блюд в облаке Supabase без привязки к личности.</li>
+    </ul>
+
+    <h2>3. Используемые сторонние сервисы и SDK</h2>
+    <p>Для стабильной работы, монетизации и аналитики Приложение использует проверенные официальные библиотеки Google:</p>
+    <ul>
+        <li><strong>Google AdMob (Google Mobile Ads SDK):</strong> Отображает рекламные баннеры, межстраничные и вознаграждающие объявления. AdMob может использовать обезличенный рекламный идентификатор устройства (GAID) для показа релевантной рекламы согласно <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Политике конфиденциальности Google</a>. Пользователь может отключить рекламу приобретением PRO-версии.</li>
+        <li><strong>Google Play Billing (версия 8.0+):</strong> Обрабатывает встроенные покупки и PRO-подписку. Все финансовые транзакции и данные банковских карт обрабатываются исключительно сервисом Google Play. Приложение не имеет доступа к вашим платежным реквизитам.</li>
+        <li><strong>Google Play In-App Review:</strong> Предоставляет безопасный системный диалог для оценки приложения внутри Google Play.</li>
+        <li><strong>Google Gemini API:</strong> Обрабатывает интерактивные запросы к ИИ-шефу (подбор замен ингредиентов, советы шеф-повара). Запросы обрабатываются в режиме реального времени и не сохраняются для профилирования.</li>
+        <li><strong>Supabase Cloud:</strong> Безопасное облачное хранилище базы данных и медиа-контента сообщества (PostgreSQL + S3 CDN).</li>
+    </ul>
+
+    <h2>4. Системные разрешения Android</h2>
+    <p>Приложение запрашивает минимальный набор разрешений:</p>
+    <ul>
+        <li><code>android.permission.INTERNET</code> — для загрузки фотографий блюд и синхронизации новых рецептов.</li>
+        <li><code>android.permission.ACCESS_NETWORK_STATE</code> — для проверки наличия соединения и экономии трафика.</li>
+        <li><code>android.permission.VIBRATE</code> — для подачи тактильного сигнала при завершении кулинарного таймера.</li>
+    </ul>
+
+    <h2>5. Защита данных детей (COPPA)</h2>
+    <p>Приложение «Рецептория» не предназначено для сбора личной информации у детей младше 13 лет (или минимального возраста, установленного в вашей юрисдикции). Мы сознательно не собираем персональные данные несовершеннолетних.</p>
+
+    <h2>6. Права пользователей (GDPR / CCPA)</h2>
+    <p>Вы имеете полное право:</p>
+    <ul>
+        <li>Очистить все сохраненные рецепты и корзину в настройках приложения или простым удалением данных приложения/кэша.</li>
+        <li>Запросить удаление опубликованных вами рецептов или комментариев из базы сообщества, обратившись в службу поддержки.</li>
+        <li>Отключить персонализацию рекламы в настройках вашего устройства Android (Google -> Реклама).</li>
+    </ul>
+
+    <h2>7. Контакты службы поддержки</h2>
+    <p>Если у вас возникли вопросы, предложения или запросы касательно политики конфиденциальности, свяжитесь с нами по электронной почте:</p>
+    <p>📧 <strong>Email разработчика:</strong> <a href="mailto:support@receptoria.app">support@receptoria.app</a></p>
+
+    <footer>
+        <p>&copy; 2026 Рецептория (Receptoria). Все права защищены.</p>
+        <p>Документ составлен в строгом соответствии с требованиями Google Play Console и законов о защите данных.</p>
+    </footer>
+</div>
+
+</body>
+</html>
