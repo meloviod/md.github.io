@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Stalker: Laser Protocol</title>
+    <link rel="icon" type="image/png" href="images/app_icon.png">
+    <style>
+        :root {
+            --bg-deep: #070b14;
+            --bg-card: rgba(15, 22, 37, 0.92);
+            --bg-glass: rgba(20, 31, 52, 0.72);
+            --cyan: #00e5ff;
+            --cyan-soft: rgba(0, 229, 255, 0.14);
+            --crimson: #ff2255;
+            --emerald: #00ff88;
+            --amber: #ffb300;
+            --text-main: #edf4ff;
+            --text-muted: #a4b5cf;
+            --border: rgba(0, 229, 255, 0.25);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Hiragino Sans", "Malgun Gothic", "Microsoft YaHei", sans-serif;
+            background:
+                radial-gradient(circle at 15% 10%, rgba(0, 229, 255, 0.12), transparent 45%),
+                radial-gradient(circle at 85% 20%, rgba(255, 34, 85, 0.10), transparent 42%),
+                radial-gradient(circle at 50% 90%, rgba(0, 255, 136, 0.08), transparent 48%),
+                var(--bg-deep);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 20px 14px 64px;
+            min-height: 100vh;
+        }
+        .wrapper {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+        .topbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            margin-bottom: 18px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 14px 18px;
+            backdrop-filter: blur(12px);
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .brand img {
+            width: 54px;
+            height: 54px;
+            border-radius: 14px;
+            border: 2px solid var(--cyan);
+            box-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
+        }
+        .brand-title {
+            font-size: 19px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            color: #fff;
+        }
+        .brand-sub {
+            font-size: 12px;
+            color: var(--cyan);
+            font-weight: 600;
+            letter-spacing: 0.8px;
+        }
+        .lang-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .lang-btn {
+            background: rgba(10, 16, 28, 0.85);
+            color: var(--text-muted);
+            border: 1px solid rgba(164, 181, 207, 0.25);
+            border-radius: 9px;
+            padding: 6px 11px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-btn:hover {
+            color: #fff;
+            border-color: var(--cyan);
+        }
+        .lang-btn.active {
+            background: var(--cyan);
+            color: #050a12;
+            border-color: var(--cyan);
+            box-shadow: 0 0 14px rgba(0, 229, 255, 0.4);
+        }
+        .hero-card {
+            position: relative;
+            border-radius: 22px;
+            overflow: hidden;
+            border: 1.5px solid var(--border);
+            margin-bottom: 22px;
+            box-shadow: 0 18px 46px rgba(0, 0, 0, 0.55);
+        }
+        .hero-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+        .hero-meta-strip {
+            background: linear-gradient(90deg, rgba(8, 14, 26, 0.96), rgba(14, 24, 42, 0.94));
+            border-top: 1px solid var(--border);
+            padding: 18px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--cyan-soft);
+            color: var(--cyan);
+            border: 1px solid var(--cyan);
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+        }
+        .hero-meta-strip h1 {
+            font-size: 26px;
+            color: #fff;
+            margin-bottom: 4px;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        code {
+            background: rgba(0, 229, 255, 0.10);
+            color: var(--cyan);
+            padding: 2px 6px;
+            border-radius: 5px;
+            font-size: 12.5px;
+        }
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+            margin-bottom: 22px;
+        }
+        .art-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+        .art-card img {
+            width: 100%;
+            height: 205px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 1px solid var(--border);
+        }
+        .art-card-body {
+            padding: 14px 18px;
+        }
+        .art-card-body h3 {
+            font-size: 15px;
+            color: var(--cyan);
+            margin-bottom: 4px;
+        }
+        .art-card-body p {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin: 0;
+        }
+        .policy-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px 30px;
+            box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+        }
+        .summary-box {
+            background: linear-gradient(135deg, rgba(0, 229, 255, 0.12), rgba(0, 255, 136, 0.08));
+            border: 1px solid rgba(0, 255, 136, 0.35);
+            border-left: 4px solid var(--emerald);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 26px;
+            font-size: 14.5px;
+            color: var(--text-main);
+        }
+        .trust-pills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 12px;
+            margin-bottom: 26px;
+        }
+        .pill {
+            background: var(--bg-glass);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px 14px;
+            text-align: center;
+        }
+        .pill .ico { font-size: 22px; margin-bottom: 4px; display: block; }
+        .pill .lbl { font-size: 12.5px; font-weight: 700; color: #fff; }
+        .pill .sub { font-size: 11px; color: var(--text-muted); }
+        h2 {
+            font-size: 19px;
+            color: var(--cyan);
+            margin: 28px 0 10px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(0, 229, 255, 0.18);
+        }
+        h3 {
+            font-size: 15.5px;
+            color: var(--amber);
+            margin: 16px 0 6px;
+        }
+        p, li {
+            color: var(--text-muted);
+            font-size: 14.5px;
+        }
+        p { margin-bottom: 12px; }
+        ul { margin-left: 22px; margin-bottom: 14px; }
+        li { margin-bottom: 6px; }
+        strong { color: var(--text-main); }
+        a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
+        a:hover { color: var(--emerald); }
+        .contact-box {
+            background: rgba(10, 17, 30, 0.9);
+            border: 1px solid rgba(255, 179, 0, 0.45);
+            border-left: 4px solid var(--amber);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-top: 14px;
+        }
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 13px;
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+        }
+        @media (max-width: 600px) {
+            .policy-card { padding: 22px 18px; }
+            .hero-meta-strip h1 { font-size: 21px; }
+        }
+    </style>
+</head>
+<body>
+<div class="wrapper">
+    <!-- Top Brand & 7-Language Switcher -->
+    <div class="topbar">
+        <div class="brand">
+            <img src="images/app_icon.png" alt="Stalker: Laser Protocol Icon">
+            <div>
+                <div class="brand-title" id="ui-app-title">Stalker: Laser Protocol</div>
+                <div class="brand-sub">com.stalker.laserprotocol</div>
+            </div>
+        </div>
+        <div class="lang-bar">
+            <button class="lang-btn active" onclick="setLang('en')">EN</button>
+            <button class="lang-btn" onclick="setLang('ru')">RU</button>
+            <button class="lang-btn" onclick="setLang('uk')">UK</button>
+            <button class="lang-btn" onclick="setLang('de')">DE</button>
+            <button class="lang-btn" onclick="setLang('ja')">JA</button>
+            <button class="lang-btn" onclick="setLang('ko')">KO</button>
+            <button class="lang-btn" onclick="setLang('zh')">ZH</button>
+        </div>
+    </div>
+
+    <!-- Hero Banner Card -->
+    <div class="hero-card">
+        <img src="images/hero_banner.jpg" alt="Stalker: Laser Protocol Banner">
+        <div class="hero-meta-strip">
+            <div>
+                <div class="badge" id="ui-badge">Official Privacy Policy</div>
+                <h1 id="ui-h1">Privacy Policy — Stalker: Laser Protocol</h1>
+                <div class="meta-line" id="ui-meta">
+                    Package: <code>com.stalker.laserprotocol</code> &bull; Effective Date: November 29, 2026
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Visual Game Showcase Cards -->
+    <div class="showcase-grid">
+        <div class="art-card">
+            <img src="images/enia_story.jpg" alt="Rescue Enia Campaign">
+            <div class="art-card-body">
+                <h3 id="ui-card1-t">100% Offline-First Gameplay</h3>
+                <p id="ui-card1-p">Your 166-sector campaign, Enia rescue progress, custom maps, and personal speedrun records stay safely on your device.</p>
+            </div>
+        </div>
+        <div class="art-card">
+            <img src="images/exosuits_armory.jpg" alt="Stalker Arsenal Exosuits">
+            <div class="art-card-body">
+                <h3 id="ui-card2-t">Secure Google Play &amp; AdMob</h3>
+                <p id="ui-card2-p">Optional exosuit cosmetics, tokens, and ad removal are processed strictly by Google Play Billing. We never see your payment details.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Policy Card -->
+    <div class="policy-card">
+        <div class="trust-pills">
+            <div class="pill"><span class="ico">🔒</span><div class="lbl" id="ui-p1-t">No Account Needed</div><div class="sub" id="ui-p1-s">Zero registration or login</div></div>
+            <div class="pill"><span class="ico">📱</span><div class="lbl" id="ui-p2-t">Local Progress</div><div class="sub" id="ui-p2-s">Stored on your Android device</div></div>
+            <div class="pill"><span class="ico">🛡️</span><div class="lbl" id="ui-p3-t">Zero PII Collected</div><div class="sub" id="ui-p3-s">No names, emails, or GPS</div></div>
+            <div class="pill"><span class="ico">👨‍👩‍👧</span><div class="lbl" id="ui-p4-t">Family-Friendly 3+</div><div class="sub" id="ui-p4-s">COPPA &amp; GDPR compliant</div></div>
+        </div>
+
+        <div class="summary-box" id="ui-summary"></div>
+        <div id="ui-body"></div>
+
+        <footer>
+            &copy; 2026 Stalker: Laser Protocol (<code>com.stalker.laserprotocol</code>). All rights reserved.
+        </footer>
+    </div>
+</div>
+
+<script>
+const POLICIES = {
+    en: {
+        appTitle: "Stalker: Laser Protocol",
+        badge: "Official Privacy Policy",
+        h1: "Privacy Policy — Stalker: Laser Protocol",
+        meta: 'Package: <code>com.stalker.laserprotocol</code> &bull; Effective Date: November 29, 2026',
+        c1t: "100% Offline-First Gameplay",
+        c1p: "Your 166-sector campaign, Enia rescue progress, custom maps, and personal speedrun records stay safely on your device.",
+        c2t: "Secure Google Play & AdMob",
+        c2p: "Optional exosuit cosmetics, tokens, and ad removal are processed strictly by Google Play Billing. We never see your payment details.",
+        p1t: "No Account Needed", p1s: "Zero registration or login",
+        p2t: "Local Progress", p2s: "Stored on your device",
+        p3t: "Zero PII Collected", p3s: "No emails, phone, or GPS",
+        p4t: "Family-Friendly 3+", p4s: "COPPA & GDPR compliant",
+        summary: "<strong>Plain-English Summary:</strong> We do not collect, sell, or store your personal information (such as your real name, email, phone number, or GPS location) on any external servers. Game progress, speedrun records, achievements, and custom levels are stored locally on your device. Advertising (Google AdMob), optional in-app purchases (Google Play Billing v8.0+), and the optional Global Stalker Leaderboard (Google Play Games Services) are handled exclusively by Google LLC.",
+        body: `
+            <h2>1. Introduction</h2>
+            <p>Welcome to <strong>Stalker: Laser Protocol</strong> ("the Game", "we", "our"). We respect your privacy and are committed to transparency regarding how data is handled when you play on Android devices.</p>
+
+            <h2>2. Information We Do NOT Collect</h2>
+            <p>The Game does not require creating a developer account. We do not collect, transmit, or store on our own servers:</p>
+            <ul>
+                <li>Personally Identifiable Information (real name, email address, phone number, physical address).</li>
+                <li>Contacts, camera, microphone, photos, files, or biometric data.</li>
+                <li>Precise GPS location or background tracking data.</li>
+            </ul>
+
+            <h2>3. Data Stored Locally on Your Device</h2>
+            <p>Your gameplay progress is saved strictly inside your device's private Android storage (<code>SharedPreferences</code>):</p>
+            <ul>
+                <li>Unlocked sectors (1–166), star ratings, move records, speedrun timers, and your integer Total Stalker Score.</li>
+                <li>Self-chosen in-game callsign (default randomized <code>Stalker#XXXXX</code>) used locally on device sector boards.</li>
+                <li>30 achievements, gameplay telemetry (steps, reflections, blasts), and custom Level Editor maps.</li>
+                <li>Zone Token balance, unlocked exosuits/colors, lasers, trails, and preferences (language, sound, haptics, controls).</li>
+            </ul>
+            <p>You can reset your campaign data at any time in <strong>Settings &gt; Reset Campaign Progress</strong> or uninstall the app to remove all local storage.</p>
+
+            <h2>4. Third-Party Services (Google AdMob, Google Play Billing &amp; Google Play Games Services)</h2>
+            <h3>A. Google AdMob (Advertising)</h3>
+            <p>The Game uses <strong>Google AdMob</strong> to display bottom banners, periodic interstitial ads (starting from Sector 15), and optional user-initiated rewarded interstitial ads (+3 Zone Tokens). Google AdMob may process technical signals such as the Android Advertising ID (AAID), coarse IP-based region, device model, OS version, and ad performance/crash diagnostics.</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+                <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google Uses Data in Ads</a></li>
+            </ul>
+
+            <h3>B. Google Play Billing (In-App Purchases)</h3>
+            <p>Optional purchases (Zone Token packs, Ad Removal, and $0.49 cosmetics including Stalker suit colors, Solar Nova laser, and energy trails) are processed securely by <strong>Google Play Billing (v8.0+)</strong>. We never access or store your payment card, bank, or billing information.</p>
+
+            <h3>C. Google Play Games Services (Global Stalker Leaderboard)</h3>
+            <p>The Game integrates optional <strong>Google Play Games Services (v2)</strong> for the Global Stalker Leaderboard. When you sign in with Google Play Games, the app submits your integer <strong>Total Stalker Score</strong> together with a compact gameplay metadata tag containing your cleared sectors count, unlocked achievements count, and equipped exosuit skin code (so other players can see your suit icon on the leaderboard alongside your public Google Play Games display name). Participating in the online leaderboard is completely optional and governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+            <h2>5. Android Permissions</h2>
+            <ul>
+                <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used solely to load AdMob ads, sync Google Play Games leaderboards, and verify Google Play purchases.</li>
+                <li><code>com.android.vending.BILLING</code>: Required for optional Google Play in-app purchases and purchase restoration.</li>
+                <li><code>com.google.android.gms.permission.AD_ID</code>: Standard Android Advertising ID permission for AdMob compliance.</li>
+                <li><code>VIBRATE</code>: Used strictly for optional tactile haptic feedback during gameplay.</li>
+            </ul>
+
+            <h2>6. Children's Privacy (COPPA)</h2>
+            <p><strong>Stalker: Laser Protocol</strong> is a family-friendly logic puzzle game rated 3+ / Everyone. We do not knowingly collect personal information from children under 13 (or 16 in the EEA).</p>
+
+            <h2>7. Your Privacy Rights (GDPR &amp; CCPA)</h2>
+            <ul>
+                <li><strong>Opt Out of Personalized Ads:</strong> Reset or delete your Advertising ID anytime in Android <code>Settings &gt; Google &gt; Ads</code>.</li>
+                <li><strong>Go Ad-Free:</strong> Permanently disable banner or all ads anytime in the in-game Arsenal.</li>
+                <li><strong>Leaderboard &amp; Data Deletion:</strong> Clear local progress via in-game Settings or manage your Google Play Games profile &amp; leaderboard data directly in your Google Account settings.</li>
+            </ul>
+
+            <h2>8. Contact Us</h2>
+            <div class="contact-box">
+                <strong>Developer Support:</strong><br>
+                Application: <strong>Stalker: Laser Protocol</strong> (<code>com.stalker.laserprotocol</code>)<br>
+                Email: <a href="mailto:dim_mel@i.ua">dim_mel@i.ua</a>
+            </div>
+        `
+    },
+    ru: {
+        appTitle: "Сталкер: Лазерный Протокол",
+        badge: "Официальная политика конфиденциальности",
+        h1: "Политика конфиденциальности — Сталкер: Лазерный Протокол",
+        meta: 'Пакет: <code>com.stalker.laserprotocol</code> &bull; Дата вступления в силу: 29 ноября 2026 г.',
+        c1t: "Оффлайн-прогресс и Таблица Лидеров",
+        c1p: "Все 166 секторов, спасение Энии, рекорды и карты хранятся локально; при желании очки синхронизируются с Google Play Играми.",
+        c2t: "Безопасность Google Play и AdMob",
+        c2p: "Покупки скафандров, лучей, шлейфов, жетонов и отключения рекламы обрабатываются напрямую через Google Play Billing.",
+        p1t: "Без регистрации", p1s: "Вход в Play Игры доброволен",
+        p2t: "Локальное хранение", p2s: "Прогресс на устройстве",
+        p3t: "Без сбора ПДн", p3s: "Без email, телефона и GPS",
+        p4t: "Семейный рейтинг 3+", p4s: "Соответствие COPPA и GDPR",
+        summary: "<strong>Кратко и простым языком:</strong> Мы не собираем, не передаём и не храним ваши персональные данные (ФИО, email, телефон, точный GPS) на собственных серверах. Игровой прогресс, статистика и рекорды хранятся локально на смартфоне. Реклама (Google AdMob), добровольные покупки (Google Play Billing v8.0+) и глобальная Таблица Лидеров (Google Play Games Services) полностью обслуживаются сервисами Google LLC.",
+        body: `
+            <h2>1. Общие положения</h2>
+            <p>Добро пожаловать в игру <strong>«Сталкер: Лазерный Протокол»</strong>. Мы уважаем вашу конфиденциальность и открыто объясняем, какие технические данные используются при работе приложения на Android.</p>
+
+            <h2>2. Какие данные мы НЕ собираем</h2>
+            <ul>
+                <li>Персональные данные: реальное имя, электронная почта, номер телефона, домашний адрес.</li>
+                <li>Контакты, камера, микрофон, фотографии, файлы устройства или биометрия.</li>
+                <li>Точная геолокация (GPS).</li>
+            </ul>
+
+            <h2>3. Данные, хранящиеся локально на устройстве</h2>
+            <p>Для сохранения игрового прогресса используется закрытое локальное хранилище Android (<code>SharedPreferences</code>):</p>
+            <ul>
+                <li>Открытые секторы (1–166), звёзды, лучшие результаты по ходам, времени и Очки Сталкера.</li>
+                <li>Выбранный локальный позывной (по умолчанию случайный <code>Сталкер#XXXXX</code>).</li>
+                <li>30 достижений, статистика Личного дела, карты Редактора, баланс жетонов и экипировка (скафандры, лазеры, шлейфы, язык, звук).</li>
+            </ul>
+            <p>Вы можете в любой момент сбросить игровой прогресс в меню <strong>Настройки &gt; Сброс прогресса</strong> или удалить приложение.</p>
+
+            <h2>4. Сторонние сервисы Google</h2>
+            <h3>А. Google AdMob (Реклама)</h3>
+            <p>В игре используется официальный SDK <strong>Google AdMob</strong> для показа нижнего баннера, межстраничной рекламы (начиная с 15-го сектора) и добровольного просмотра рекламы с вознаграждением (+3 жетона). AdMob может обрабатывать рекламный идентификатор Android (AAID), приблизительный регион по IP, модель устройства и статистику показов.</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Политика конфиденциальности Google</a></li>
+                <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Как Google использует данные в рекламе</a></li>
+            </ul>
+
+            <h3>Б. Google Play Billing (Покупки в приложении)</h3>
+            <p>Все покупки (паки жетонов, отключение рекламы, цвета скафандров, лазер «Солнечная Нова» и шлейфы за $0.49) защищены и обрабатываются исключительно <strong>Google Play Billing (v8.0+)</strong>. Мы никогда не видим данные вашей банковской карты.</p>
+
+            <h3>В. Google Play Games Services (Таблица Лидеров Сталкеров)</h3>
+            <p>В игре подключён добровольный сервис <strong>Google Play Games Services (v2)</strong> для работы мировой Таблицы Лидеров. При входе в профиль Google Play Игр приложение передаёт на серверы Google ваши целочисленные <strong>Очки Сталкера</strong> и компактный игровой тег (количество пройденных секторов, число полученных достижений и код надетого скина скафандра для визуального отображения рядом с вашим публичным ником Google Play Игр). Участие в рейтинге добровольно и регулируется <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Политикой конфиденциальности Google</a>.</p>
+
+            <h2>5. Используемые разрешения Android</h2>
+            <ul>
+                <li><code>INTERNET</code> и <code>ACCESS_NETWORK_STATE</code> — загрузка рекламы Google AdMob, синхронизация Таблицы Лидеров Google Play Игр и проверка покупок Google Play.</li>
+                <li><code>com.android.vending.BILLING</code> — обработка и восстановление покупок Google Play.</li>
+                <li><code>com.google.android.gms.permission.AD_ID</code> — стандартное разрешение рекламного ID для AdMob.</li>
+                <li><code>VIBRATE</code> — тактильный виброотклик в игре (отключается в настройках).</li>
+            </ul>
+
+            <h2>6. Конфиденциальность детей (COPPA)</h2>
+            <p>Игра имеет возрастной рейтинг 3+ и является семейной головоломкой. Мы не собираем персональные данные детей младше 13 лет (или 16 лет в ЕС).</p>
+
+            <h2>7. Ваши права (GDPR и CCPA)</h2>
+            <ul>
+                <li><strong>Отказ от персонализации рекламы:</strong> сбросьте или удалите рекламный ID в настройках Android: <code>Настройки &gt; Google &gt; Реклама</code>.</li>
+                <li><strong>Игра без рекламы:</strong> вы можете навсегда отключить баннер или всю рекламу в игровом Арсенале.</li>
+                <li><strong>Управление данными рейтинга:</strong> вы можете удалить свой профиль и результаты Google Play Игр в настройках аккаунта Google.</li>
+            </ul>
+
+            <h2>8. Контактная информация</h2>
+            <div class="contact-box">
+                <strong>Поддержка разработчика:</strong><br>
+                Приложение: <strong>Сталкер: Лазерный Протокол</strong> (<code>com.stalker.laserprotocol</code>)<br>
+                Email: <a href="mailto:dim_mel@i.ua">dim_mel@i.ua</a>
+            </div>
+        `
+    },
+    uk: {
+        appTitle: "Сталкер: Лазерний Протокол",
+        badge: "Офіційна політика конфіденційності",
+        h1: "Політика конфіденційності — Сталкер: Лазерний Протокол",
+        meta: 'Пакет: <code>com.stalker.laserprotocol</code> &bull; Дата набрання чинності: 29 листопада 2026 р.',
+        c1t: "Офлайн-прогрес і Таблиця Лідерів",
+        c1p: "Усі 166 секторів, рекорди та мапи зберігаються локально, а за бажанням Очки Сталкера синхронізуються з Google Play Іграми.",
+        c2t: "Безпека Google Play та AdMob",
+        c2p: "Покупки скафандрів, променів, шлейфів, жетонів і вимкнення реклами обробляються виключно через Google Play Billing.",
+        p1t: "Без реєстрації", p1s: "Вхід у Play Ігри добровільний",
+        p2t: "Локальне збереження", p2s: "Прогрес на пристрої",
+        p3t: "Без збору ПД", p3s: "Жодних email, телефону чи GPS",
+        p4t: "Сімейний рейтинг 3+", p4s: "Відповідність COPPA та GDPR",
+        summary: "<strong>Коротко:</strong> Ми не збираємо, не продаємо і не зберігаємо ваші персональні дані на власних серверах. Весь прогрес зберігається локально на вашому пристрої Android. Реклама (Google AdMob), покупки (Google Play Billing v8.0+) та світова Таблиця Лідерів (Google Play Games Services) обслуговуються Google LLC.",
+        body: `
+            <h2>1. Загальні положення</h2>
+            <p>Ласкаво просимо до гри <strong>«Сталкер: Лазерний Протокол»</strong>. Ми поважаємо вашу приватність і не збираємо жодних особистих даних гравців на власних серверах.</p>
+            <h2>2. Дані на вашому пристрої</h2>
+            <p>Прогрес кампанії (166 секторів), зірки, рекорди, Очки Сталкера, 30 досягнень, позивний, налаштування та куплені скіни зберігаються локально в <code>SharedPreferences</code> пристрою.</p>
+            <h2>3. Сторонні сервіси Google</h2>
+            <p>Гра використовує <strong>Google AdMob</strong> (банер, міжсторінкова реклама з 15-го рівня та добровільна реклама +3 жетони), <strong>Google Play Billing (v8.0+)</strong> для покупок у додатку, а також добровільний сервіс <strong>Google Play Games Services (v2)</strong> для світової <strong>Таблиці Лідерів</strong> (передаються Очки Сталкера, кількість пройдених секторів, досягнень і код скіна скафандра разом із публічним ніком Google Play Ігор). Детальніше: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Політика конфіденційності Google</a>.</p>
+            <h2>4. Дозволи Android</h2>
+            <ul>
+                <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code> — робота Google AdMob, синхронізація Таблиці Лідерів Google Play Ігор та перевірка покупок Google Play.</li>
+                <li><code>com.android.vending.BILLING</code> — покупки та відновлення покупок.</li>
+                <li><code>VIBRATE</code> — тактильна вібрація під час гри.</li>
+            </ul>
+            <h2>5. Контакти</h2>
+            <div class="contact-box">
+                <strong>Підтримка:</strong> <a href="mailto:dim_mel@i.ua">dim_mel@i.ua</a> (<code>com.stalker.laserprotocol</code>)
+            </div>
+        `
+    },
+    de: {
+        appTitle: "Stalker: Laser-Protokoll",
+        badge: "Offizielle Datenschutzerklärung",
+        h1: "Datenschutzerklärung — Stalker: Laser-Protokoll",
+        meta: 'Paket: <code>com.stalker.laserprotocol</code> &bull; Gültig ab: 29. November 2026',
+        c1t: "Offline-Fortschritt & Rangliste",
+        c1p: "Alle 166 Sektoren, 30 Erfolge und eigene Level bleiben lokal; optional synchronisiert deine Punktzahl mit Google Play Spiele.",
+        c2t: "Sicheres Google Play & AdMob",
+        c2p: "Optionale Anzugfarben, Laser, Spuren, Tokens und Werbefreiheit werden ausschließlich über Google Play Billing abgewickelt.",
+        p1t: "Kein Konto nötig", p1s: "Play Spiele optional",
+        p2t: "Lokaler Spielstand", p2s: "Nur auf deinem Gerät",
+        p3t: "Keine PII-Daten", p3s: "Kein Name, E-Mail oder GPS",
+        p4t: "Familienfreundlich 3+", p4s: "DSGVO- & COPPA-konform",
+        summary: "<strong>Kurzfassung:</strong> Wir erheben, verkaufen oder speichern keine personenbezogenen Daten auf eigenen Servern. Alle Spielstände bleiben lokal auf deinem Gerät. Werbung (Google AdMob), Käufe (Google Play Billing v8.0+) und die optionale globale Rangliste (Google Play Games Services) erfolgen ausschließlich über Google LLC.",
+        body: `
+            <h2>1. Keine Erhebung personenbezogener Daten</h2>
+            <p>Für <strong>Stalker: Laser-Protokoll</strong> ist kein eigenes Entwicklerkonto erforderlich. Wir erheben weder Namen, E-Mail-Adressen, Kontakte noch GPS-Standortdaten.</p>
+            <h2>2. Lokale Speicherung</h2>
+            <p>Spielfortschritt (166 Sektoren), Sterne, Stalker-Punkte, 30 Erfolge, Rufzeichen und Einstellungen werden lokal in Android <code>SharedPreferences</code> gespeichert.</p>
+            <h2>3. Drittanbieter (Google AdMob, Google Play Billing &amp; Google Play Spiele-Dienste)</h2>
+            <p>Wir nutzen <strong>Google AdMob</strong> (Banner, Vollbildwerbung ab Sektor 15, freiwillige belohnte Werbung für +3 Tokens), <strong>Google Play Billing (v8.0+)</strong> für optionale Käufe sowie optional <strong>Google Play Games Services (v2)</strong> für die <strong>Globale Stalker-Rangliste</strong> (übermittelt werden Gesamtpunkte, abgeschlossene Sektoren, Erfolge und dein aktiver Anzug-Skin-Code zusammen mit deinem Play-Spiele-Namen). Siehe <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google-Datenschutzerklärung</a>.</p>
+            <h2>4. Rechte gemäß DSGVO</h2>
+            <p>Du kannst personalisierte Werbung jederzeit unter <code>Einstellungen &gt; Google &gt; Werbung</code> deaktivieren, lokale Spieldaten in den Spieleinstellungen löschen und dein Google Play Spiele-Profil im Google-Konto verwalten.</p>
+            <h2>5. Kontakt</h2>
+            <div class="contact-box"><strong>Support:</strong> <a href="mailto:dim_mel@i.ua">dim_mel@i.ua</a></div>
+        `
+    },
+    ja: {
+        appTitle: "ストーカー：レーザープロトコル",
+        badge: "公式プライバシーポリシー",
+        h1: "プライバシーポリシー — ストーカー：レーザープロトコル",
+        meta: 'パッケージ：<code>com.stalker.laserprotocol</code> &bull; 発効日：2026年11月29日',
+        c1t: "オフライン保存＆世界ランキング",
+        c1p: "全166セクターと30実績は端末内に保存され、任意でGoogle Play ゲームの世界ランキングと同期できます。",
+        c2t: "安心のGoogle Play課金＆AdMob",
+        c2p: "スーツ・レーザー・トレイル・トークン・広告削除の購入はGoogle Play Billingで安全に処理されます。",
+        p1t: "登録不要", p1s: "Play ゲーム連携は任意",
+        p2t: "端末内保存", p2s: "自社サーバー送信なし",
+        p3t: "個人情報不収集", p3s: "氏名・メール・GPSなし",
+        p4t: "全年齢対象 3+", p4s: "COPPA・GDPR準拠",
+        summary: "<strong>概要：</strong>当アプリはユーザーの個人識別情報（氏名、メールアドレス、電話番号、GPS位置情報など）を自社サーバーで一切収集・販売・保存しません。広告（Google AdMob）、アプリ内課金（Google Play Billing v8.0+）、および任意の世界ランキング（Google Play Games Services）はGoogle LLCにより管理されます。",
+        body: `
+            <h2>1. 収集しない情報</h2>
+            <p>独自アカウント登録は不要であり、氏名・連絡先・メール・GPS位置情報・カメラ・写真等の個人情報は一切収集しません。</p>
+            <h2>2. 端末内に保存されるデータ</h2>
+            <p>166セクターのクリア状況、スター数、タイム記録、ストーカースコア、30実績、設定および購入済みアイテムはAndroidの<code>SharedPreferences</code>内に保存されます。</p>
+            <h2>3. 第三者サービス（Google AdMob・Google Play課金・Google Play ゲーム）</h2>
+            <p>広告配信には<strong>Google AdMob</strong>、任意のアプリ内購入には<strong>Google Play Billing (v8.0+)</strong>、および任意の世界<strong>リーダーボード</strong>機能には<strong>Google Play Games Services (v2)</strong>を使用しています。Play ゲームにサインインした場合、ストーカースコア、クリア数、実績数、装備スーツコードがPlay ゲーム公開名とともにGoogleへ送信されます。詳細は<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googleプライバシーポリシー</a>をご確認ください。</p>
+            <h2>4. お問い合わせ</h2>
+            <div class="contact-box"><strong>サポート：</strong> <a href="mailto:dim_mel@i.ua">dim_mel@i.ua</a></div>
+        `
+    },
+    ko: {
+        appTitle: "스토커: 레이저 프로토콜",
+        badge: "공식 개인정보 처리방침",
+        h1: "개인정보 처리방침 — 스토커: 레이저 프로토콜",
+        meta: '패키지: <code>com.stalker.laserprotocol</code> &bull; 시행일: 2026년 11월 29일',
+        c1t: "오프라인 저장 & 글로벌 리더보드",
+        c1p: "166개 섹터와 30개 업적은 기기에 저장되며, 원할 경우 Google Play 게임 글로벌 리더보드에 동기화됩니다.",
+        c2t: "안전한 Google Play 결제 & AdMob",
+        c2p: "슈트, 레이저, 궤적, 토큰 및 광고 제거 구매는 Google Play Billing을 통해 안전하게 처리됩니다.",
+        p1t: "회원가입 불필요", p1s: "Play 게임 연동 선택 사항",
+        p2t: "기기 내 저장", p2s: "개발자 서버 저장 없음",
+        p3t: "개인정보 미수집", p3s: "이름, 이메일, GPS 없음",
+        p4t: "전체 이용가 3+", p4s: "COPPA & GDPR 준수",
+        summary: "<strong>요약:</strong> 본 게임은 사용자의 실명, 이메일, 전화번호, GPS 위치 등 개인식별정보를 자체 서버에 수집하거나 저장하지 않습니다. 광고(Google AdMob), 인앱 결제(Google Play Billing v8.0+) 및 선택적 글로벌 리더보드(Google Play Games Services)는 Google LLC에서 안전하게 처리합니다.",
+        body: `
+            <h2>1. 수집하지 않는 정보</h2>
+            <p>별도 회원가입이 필요 없으며, 이름·이메일·연락처·정확한 GPS 위치 정보를 수집하지 않습니다.</p>
+            <h2>2. 기기 내 로컬 저장 데이터</h2>
+            <p>166개 섹터 클리어 기록, 별, 스토커 점수, 30개 업적, 커스텀 맵 및 설정은 Android <code>SharedPreferences</code>에 저장됩니다.</p>
+            <h2>3. 제3자 서비스 (Google AdMob, Google Play Billing &amp; Google Play 게임)</h2>
+            <p>광고 제공을 위해 <strong>Google AdMob</strong>을, 선택적 인앱 구매를 위해 <strong>Google Play Billing (v8.0+)</strong>을, 글로벌 <strong>리더보드</strong>를 위해 선택적 <strong>Google Play Games Services (v2)</strong>를 사용합니다. 로그인 시 스토커 점수, 클리어 섹터 수, 업적 수 및 장착 슈트 스킨 코드가 공개 Play 게임 닉네임과 함께 전송됩니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참조하세요.</p>
+            <h2>4. 문의처</h2>
+            <div class="contact-box"><strong>개발자 지원:</strong> <a href="mailto:dim_mel@i.ua">dim_mel@i.ua</a></div>
+        `
+    },
+    zh: {
+        appTitle: "潜行者：激光协议",
+        badge: "官方隐私政策",
+        h1: "隐私政策 — 潜行者：激光协议",
+        meta: '应用包名：<code>com.stalker.laserprotocol</code> &bull; 生效日期：2026年11月29日',
+        c1t: "本地存档与全球排行榜",
+        c1p: "全部166个扇区与30项成就均保存在本地；登录 Google Play 游戏后可自愿同步至全球潜行者排行榜。",
+        c2t: "Google Play 与 AdMob 安全保障",
+        c2p: "宇航服配色、激光、拖尾、代币与去广告等可选购买均由 Google Play Billing 直接处理。",
+        p1t: "无需注册账号", p1s: "排行榜登录完全自愿",
+        p2t: "本地安全存档", p2s: "无开发者私有服务器",
+        p3t: "零个人信息收集", p3s: "不收集姓名、邮箱或GPS",
+        p4t: "全年龄适宜 3+", p4s: "符合 COPPA 与 GDPR",
+        summary: "<strong>简要说明：</strong>我们不会在任何外部私有服务器上收集、出售或存储您的个人身份信息（如真实姓名、电子邮箱、电话号码或精确GPS定位）。广告展示（Google AdMob）、可选应用内购买（Google Play Billing v8.0+）以及自愿参与的全球排行榜（Google Play Games Services）均由 Google LLC 官方安全提供。",
+        body: `
+            <h2>1. 我们不收集的信息</h2>
+            <p>本游戏无需注册开发者账号，绝不收集姓名、邮箱、通讯录、照片、麦克风或精确GPS定位数据。</p>
+            <h2>2. 保存在您设备本地的数据</h2>
+            <p>166个扇区通关进度、星级、潜行者总积分、30项成就、编辑器关卡及语言等偏好均保存于设备的 Android <code>SharedPreferences</code> 中。</p>
+            <h2>3. 第三方服务（Google AdMob、Google Play 结算与 Google Play 游戏）</h2>
+            <p>本应用使用 <strong>Google AdMob</strong> 展示横幅、插页及自愿观看激励广告（+3枚代币），使用 <strong>Google Play Billing (v8.0+)</strong> 处理应用内购买，并集成可选的 <strong>Google Play Games Services (v2)</strong> 用于全球<strong>潜行者排行榜</strong>（登录后将同步潜行者总积分、通关扇区数、成就数量及当前宇航服涂装代码，并搭配您的公开 Play 游戏昵称展示）。详情请参阅 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私权政策</a>。</p>
+            <h2>4. 联系我们</h2>
+            <div class="contact-box"><strong>开发者支持：</strong> <a href="mailto:dim_mel@i.ua">dim_mel@i.ua</a></div>
+        `
+    }
+};
+
+function setLang(lang) {
+    const p = POLICIES[lang] || POLICIES.en;
+    document.documentElement.lang = lang;
+    document.getElementById("ui-app-title").textContent = p.appTitle;
+    document.getElementById("ui-badge").textContent = p.badge;
+    document.getElementById("ui-h1").textContent = p.h1;
+    document.getElementById("ui-meta").innerHTML = p.meta;
+    document.getElementById("ui-card1-t").textContent = p.c1t;
+    document.getElementById("ui-card1-p").textContent = p.c1p;
+    document.getElementById("ui-card2-t").textContent = p.c2t;
+    document.getElementById("ui-card2-p").textContent = p.c2p;
+    document.getElementById("ui-p1-t").textContent = p.p1t;
+    document.getElementById("ui-p1-s").textContent = p.p1s;
+    document.getElementById("ui-p2-t").textContent = p.p2t;
+    document.getElementById("ui-p2-s").textContent = p.p2s;
+    document.getElementById("ui-p3-t").textContent = p.p3t;
+    document.getElementById("ui-p3-s").textContent = p.p3s;
+    document.getElementById("ui-p4-t").textContent = p.p4t;
+    document.getElementById("ui-p4-s").textContent = p.p4s;
+    document.getElementById("ui-summary").innerHTML = p.summary;
+    document.getElementById("ui-body").innerHTML = p.body;
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.textContent.toLowerCase() === lang);
+    });
+}
+
+// Auto-detect browser language on initial load
+(function init() {
+    const nav = (navigator.language || "en").toLowerCase().slice(0, 2);
+    setLang(POLICIES[nav] ? nav : "en");
+})();
+</script>
+</body>
+</html>
