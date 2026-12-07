@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Ultimate XO 3D</title>
+  <style>
+    :root {
+      --bg: #080d1e;
+      --surface: #111936;
+      --surface-2: #18234a;
+      --border: rgba(0, 229, 255, 0.22);
+      --text: #eef3ff;
+      --muted: #9eb0d6;
+      --accent: #00e5ff;
+      --accent-2: #ff2e97;
+      --gold: #f5b942;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", "Yu Gothic", "Malgun Gothic", sans-serif;
+      background: radial-gradient(circle at top right, #1b1240 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      background: linear-gradient(135deg, rgba(0,229,255,0.12), rgba(255,46,151,0.10));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 28px 24px;
+      margin-bottom: 24px;
+      backdrop-filter: blur(8px);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.85rem;
+      letter-spacing: 0.02em;
+      background: linear-gradient(90deg, #ffffff, var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .meta {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .lang-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn:hover { border-color: var(--accent); }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #061026;
+      border-color: var(--accent);
+    }
+    main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 28px 32px;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.2rem;
+      margin-top: 26px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding-bottom: 6px;
+    }
+    h2:first-child { margin-top: 0; }
+    p, li { color: #dce6ff; font-size: 0.97rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 185, 66, 0.15);
+      border: 1px solid rgba(245, 185, 66, 0.45);
+      color: var(--gold);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      margin: 12px 0;
+    }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div>
+          <h1>Ultimate XO 3D — Privacy Policy</h1>
+          <p class="meta">Package ID: <code>com.ultimatexo.game</code> &bull; Effective Date: 2026-12-04</p>
+        </div>
+      </div>
+      <div class="lang-bar" role="tablist" aria-label="Language selector">
+        <button class="lang-btn active" onclick="setLang('en', this)">🇬🇧 English</button>
+        <button class="lang-btn" onclick="setLang('ru', this)">🇷🇺 Русский</button>
+        <button class="lang-btn" onclick="setLang('uk', this)">🇺🇦 Українська</button>
+        <button class="lang-btn" onclick="setLang('zh', this)">🇨🇳 中文</button>
+        <button class="lang-btn" onclick="setLang('ja', this)">🇯🇵 日本語</button>
+        <button class="lang-btn" onclick="setLang('ko', this)">🇰🇷 한국어</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ENGLISH -->
+      <section id="lang-en" class="lang-section active">
+        <h2>1. Overview</h2>
+        <p><strong>Ultimate XO 3D</strong> ("the App") is a 3D strategic board game developed for Android (<code>com.ultimatexo.game</code>). We respect your privacy. The App does <strong>not</strong> require account registration, does <strong>not</strong> collect your name, email address, phone number, or contacts, and does <strong>not</strong> operate any cloud servers storing personal user profiles.</p>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>All gameplay progress and settings—including your ELO rating, match history, solved puzzles, selected 3D theme, language, camera angle, audio preferences, hint balance, and PRO unlock status—are stored exclusively on your device via Android DataStore/Room storage. Deleting the App or clearing App data removes this local data.</p>
+
+        <h2>3. Advertising (Google AdMob &amp; UMP Consent)</h2>
+        <p>The free version of Ultimate XO 3D displays banner, interstitial, and optional rewarded video ads provided by <strong>Google AdMob</strong>. If you unlock <strong>Ultimate XO PRO</strong> (one-time purchase or 24-hour rewarded trial), advertisements are disabled.</p>
+        <ul>
+          <li>Google AdMob may collect device identifiers (such as the Android Advertising ID), approximate location derived from IP address, app interaction events, and crash/performance diagnostics to serve and measure ads.</li>
+          <li>For users in the EEA, UK, Switzerland, and applicable US states, the App uses Google's <strong>User Messaging Platform (UMP)</strong> to request your consent before displaying personalized ads. You can change or revoke your ad privacy preferences at any time via <em>Settings → Ad Privacy</em> inside the App or via your Android system settings (<em>Settings → Google → Ads</em>).</li>
+          <li>Learn more about Google's data practices: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> &amp; <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How Google uses information from apps</a>.</li>
+        </ul>
+
+        <h2>4. In-App Purchases (Google Play Billing)</h2>
+        <p>Optional purchases (<strong>Ultimate XO PRO</strong> lifetime unlock and <strong>AI Hint Packs</strong>) are processed exclusively by <strong>Google Play Billing</strong>. We never receive, process, or store your payment card details or billing address. To display estimated localized prices when your device is offline, the App may read your SIM card country code (<code>TelephonyManager.simCountryIso</code>) locally on-device; this value is never transmitted off your device.</p>
+
+        <h2>5. Local Multiplayer Permissions (Nearby P2P &amp; Wi-Fi)</h2>
+        <p>To support optional 2-player local duels without internet, the App requests Bluetooth and Wi-Fi / Nearby Devices permissions solely when you enter Multiplayer mode:</p>
+        <ul>
+          <li><strong>Nearby Connections (Bluetooth / Wi-Fi Direct)</strong> and <strong>Local Wi-Fi TCP/UDP</strong> are used exclusively to discover nearby opponents and transmit board moves directly between two devices.</li>
+          <li>On Android 12+ (API 31+), <code>BLUETOOTH_SCAN</code> and <code>NEARBY_WIFI_DEVICES</code> declare <code>neverForLocation</code>. On older Android 8–11 devices, Android requires coarse/fine location permission to scan for nearby Bluetooth/Wi-Fi peers—the App <strong>never</strong> collects, logs, or transmits GPS or physical location data.</li>
+        </ul>
+
+        <h2>6. Children's Privacy</h2>
+        <p>Ultimate XO 3D is intended for a general audience and is not specifically directed to children under the age of 13 (or the minimum digital consent age in your jurisdiction). We do not knowingly collect personal information from children.</p>
+
+        <h2>7. Your Rights &amp; Data Deletion</h2>
+        <p>Because we do not maintain user accounts or cloud databases, we hold no personal data about you on our servers. You can erase all locally stored game data at any time via <em>Android Settings → Apps → Ultimate XO 3D → Storage → Clear data</em>, and reset or delete your Android Advertising ID in your device's Google Ads settings.</p>
+
+        <h2>8. Changes &amp; Contact</h2>
+        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+        <div class="badge">Contact email: <strong>support@ultimatexo.game</strong> <em>(Replace with your actual developer email before publishing!)</em></div>
+      </section>
+
+      <!-- RUSSIAN -->
+      <section id="lang-ru" class="lang-section">
+        <h2>1. Общие положения</h2>
+        <p><strong>Ultimate XO 3D</strong> («Приложение», пакет <code>com.ultimatexo.game</code>) — это 3D-настольная стратегическая игра для Android. Мы уважаем вашу конфиденциальность. Приложение <strong>не требует</strong> регистрации аккаунта, <strong>не собирает</strong> ваше имя, электронную почту, номер телефона или контакты и <strong>не использует</strong> собственные серверы для хранения персональных данных игроков.</p>
+
+        <h2>2. Данные, хранимые локально на устройстве</h2>
+        <p>Весь игровой прогресс и настройки — рейтинг ELO, история партий, решённые задачи, выбранная 3D-тема, язык, ракурс камеры, настройки звука, баланс подсказок и статус PRO — хранятся исключительно локально на вашем устройстве (Android DataStore / Room). Удаление Приложения или очистка его данных полностью удаляет эту информацию.</p>
+
+        <h2>3. Реклама (Google AdMob и согласие UMP)</h2>
+        <p>Бесплатная версия Ultimate XO 3D показывает баннерную, межстраничную и добровольную рекламу с вознаграждением через <strong>Google AdMob</strong>. При покупке <strong>Ultimate XO PRO</strong> (или активации бесплатного 24-часового пробного PRO-периода) реклама полностью отключается.</p>
+        <ul>
+          <li>Google AdMob может обрабатывать рекламный идентификатор Android (Advertising ID), приблизительное местоположение по IP-адресу, данные о взаимодействии с рекламой и диагностику сбоев для показа и аналитики рекламы.</li>
+          <li>Для пользователей в ЕЭЗ, Великобритании, Швейцарии и ряде штатов США используется Google <strong>User Messaging Platform (UMP)</strong> для запроса согласия перед показом персонализированной рекламы. Изменить выбор можно в любой момент в разделе <em>Настройки → Конфиденциальность рекламы</em> внутри игры или в системных настройках Android (<em>Настройки → Google → Реклама</em>).</li>
+          <li>Подробнее: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Политика конфиденциальности Google</a>.</li>
+        </ul>
+
+        <h2>4. Встроенные покупки (Google Play Billing)</h2>
+        <p>Все покупки (<strong>Ultimate XO PRO</strong> навсегда и <strong>паки подсказок ИИ</strong>) обрабатываются исключительно платёжной системой <strong>Google Play</strong>. Мы не получаем и не храним данные ваших банковских карт. Для отображения ориентировочной валюты при отсутствии интернета Приложение может локально считывать код страны SIM-карты (<code>simCountryIso</code>) без передачи этих данных в сеть.</p>
+
+        <h2>5. Разрешения локального мультиплеера (Nearby P2P и Wi-Fi)</h2>
+        <p>Для локальных дуэлей вдвоём без интернета Приложение запрашивает разрешения Bluetooth и Wi-Fi только при входе в раздел мультиплеера:</p>
+        <ul>
+          <li><strong>Nearby Connections (Bluetooth / Wi-Fi Direct)</strong> и <strong>локальный Wi-Fi TCP/UDP</strong> используются исключительно для поиска второго устройства рядом и передачи ходов партии напрямую между игроками.</li>
+          <li>На Android 12+ используется флаг <code>neverForLocation</code>. На Android 8–11 система Android требует разрешение геолокации для сканирования Bluetooth/Wi-Fi устройств рядом — Приложение <strong>никогда</strong> не собирает, не сохраняет и не передаёт ваши GPS-координаты.</li>
+        </ul>
+
+        <h2>6. Конфиденциальность детей</h2>
+        <p>Приложение предназначено для широкой аудитории и не нацелено специально на детей младше 13 лет. Мы сознательно не собираем персональные данные детей.</p>
+
+        <h2>7. Ваши права и удаление данных</h2>
+        <p>Мы не храним ваши персональные данные на своих серверах. Вы можете в любой момент удалить все локальные игровые данные через <em>Настройки Android → Приложения → Ultimate XO 3D → Память → Очистить данные</em>, а также сбросить рекламный идентификатор в настройках Google на устройстве.</p>
+
+        <h2>8. Контакты и обновления</h2>
+        <p>Мы можем периодически обновлять данную Политику конфиденциальности. Актуальная версия всегда публикуется на этой странице.</p>
+        <div class="badge">Email для связи: <strong>support@ultimatexo.game</strong> <em>(Перед публикацией замените на ваш реальный email разработчика!)</em></div>
+      </section>
+
+      <!-- UKRAINIAN -->
+      <section id="lang-uk" class="lang-section">
+        <h2>1. Загальні положення</h2>
+        <p><strong>Ultimate XO 3D</strong> («Додаток», пакет <code>com.ultimatexo.game</code>) — це 3D-стратегічна настільна гра для Android. Ми поважаємо вашу конфіденційність. Додаток <strong>не вимагає</strong> реєстрації облікового запису, <strong>не збирає</strong> ваше ім'я, електронну пошту, номер телефону чи контакти та <strong>не зберігає</strong> персональні дані гравців на власних серверах.</p>
+
+        <h2>2. Дані, що зберігаються локально</h2>
+        <p>Увесь ігровий прогрес і налаштування (рейтинг ELO, історія партій, розв'язані задачі, 3D-тема, мова, ракурс камери, баланс підказок і статус PRO) зберігаються виключно на вашому пристрої через Android DataStore / Room.</p>
+
+        <h2>3. Реклама (Google AdMob і згода UMP)</h2>
+        <p>Безкоштовна версія використовує <strong>Google AdMob</strong> для показу банерної, міжсторінкової та добровільної реклами з винагородою. Після активації <strong>Ultimate XO PRO</strong> реклама повністю вимикається. Для регіонів ЄЕЗ/Великої Британії/США застосовується Google UMP для керування згодою на рекламу. Детальніше: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Політика конфіденційності Google</a>.</p>
+
+        <h2>4. Покупки в додатку (Google Play Billing)</h2>
+        <p>Усі покупки (<strong>Ultimate XO PRO</strong> та <strong>паки підказок ШІ</strong>) обробляються виключно через <strong>Google Play</strong>. Ми не маємо доступу до платіжних карток. Для офлайн-відображення локальної валюти може локально зчитуватися код країни SIM-карти без передачі в мережу.</p>
+
+        <h2>5. Локальний мультиплеєр (Nearby P2P і Wi-Fi)</h2>
+        <p>Дозволи Bluetooth / Wi-Fi / Nearby використовуються виключно для пошуку суперника поруч та обміну ходами напряму між пристроями. Додаток <strong>ніколи</strong> не збирає і не передає вашу GPS-локацію.</p>
+
+        <h2>6. Контакти та видалення даних</h2>
+        <p>Оскільки ми не зберігаємо персональні дані на серверах, видалити весь прогрес можна в налаштуваннях Android (<em>Додатки → Ultimate XO 3D → Очистити дані</em>).</p>
+        <div class="badge">Контактний email: <strong>support@ultimatexo.game</strong> <em>(Замініть на ваш реальний email перед публікацією!)</em></div>
+      </section>
+
+      <!-- CHINESE (SIMPLIFIED) -->
+      <section id="lang-zh" class="lang-section">
+        <h2>1. 概述</h2>
+        <p><strong>Ultimate XO 3D</strong>（软件包 <code>com.ultimatexo.game</code>）是一款面向 Android 的 3D 策略棋盘游戏。我们重视您的隐私：本应用<strong>无需注册账号</strong>，<strong>不收集</strong>您的姓名、邮箱、电话或通讯录，也<strong>不在任何云端服务器</strong>存储个人用户资料。</p>
+
+        <h2>2. 本地存储的数据</h2>
+        <p>您的 ELO 等级分、对局记录、108 道战术谜题进度、3D 主题、语言、视角、提示余额和 PRO 解锁状态均仅保存在您的设备本地（Android DataStore / Room）。卸载应用或清除应用数据即可彻底删除。</p>
+
+        <h2>3. 广告服务（Google AdMob 与 UMP 隐私同意）</h2>
+        <p>免费版本通过 <strong>Google AdMob</strong> 展示横幅、插页及自愿观看的激励视频广告；解锁 <strong>Ultimate XO PRO</strong> 后将永久移除所有广告。AdMob 可能会收集 Android 广告 ID、基于 IP 的大致位置及崩溃/性能诊断数据以投放和衡量广告。详情请参阅 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私权政策</a>。</p>
+
+        <h2>4. 应用内购买（Google Play 结算）</h2>
+        <p>所有购买项目（PRO 永久版及 AI 提示包）均由 <strong>Google Play</strong> 安全处理，本应用不会获取或存储您的银行卡信息。离线时应用可能在本地读取 SIM 卡国家代码以显示参考货币，不会上传至网络。</p>
+
+        <h2>5. 本地双人对战权限（Nearby P2P / Wi-Fi）</h2>
+        <p>蓝牙、Wi-Fi 与附近设备权限仅在您使用局域网或近场双人对战时用于发现附近对手并直接传输落子数据。本应用<strong>绝不</strong>收集或上传您的 GPS 位置信息。</p>
+
+        <h2>6. 联系我们</h2>
+        <div class="badge">联系邮箱：<strong>support@ultimatexo.game</strong> <em>（发布前请替换为您的实际开发者邮箱）</em></div>
+      </section>
+
+      <!-- JAPANESE -->
+      <section id="lang-ja" class="lang-section">
+        <h2>1. 概要</h2>
+        <p><strong>Ultimate XO 3D</strong>（パッケージ名：<code>com.ultimatexo.game</code>）は Android 向け 3D 戦略ボードゲームです。本アプリはアカウント登録を必要とせず、氏名・メールアドレス・電話番号などの個人情報を収集せず、外部サーバーにユーザープロファイルを保存しません。</p>
+
+        <h2>2. 端末内に保存されるデータ</h2>
+        <p>ELO レーティング、対局履歴、パズル進捗、3D テーマ、言語、カメラ設定、ヒント残高、PRO ステータスはすべて Android DataStore / Room を通じてお使いの端末内にのみ保存されます。</p>
+
+        <h2>3. 広告（Google AdMob および UMP 同意管理）</h2>
+        <p>無料版では <strong>Google AdMob</strong> によりバナー・インタースティシャル・任意視聴のリワード広告が表示されます。<strong>Ultimate XO PRO</strong> を購入するとすべての広告が非表示になります。AdMob は広告配信および計測のため広告 ID や診断情報を処理する場合があります。詳細は <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a>をご確認ください。</p>
+
+        <h2>4. アプリ内課金（Google Play Billing）</h2>
+        <p>すべての購入処理は <strong>Google Play</strong> によって安全に行われ、当アプリが決済情報を受け取ることはありません。オフライン時の参考通貨表示のため端末内で SIM 国コードを参照する場合がありますが、外部へ送信されることはありません。</p>
+
+        <h2>5. ローカル対戦の権限（Nearby P2P / Wi-Fi）</h2>
+        <p>Bluetooth および Wi-Fi / 付近のデバイス権限は、ローカル対戦で近くの相手を検出し対局データを直接送受信する目的にのみ使用されます。GPS 位置情報を収集・送信することは一切ありません。</p>
+
+        <h2>6. お問い合わせ</h2>
+        <div class="badge">連絡先メール：<strong>support@ultimatexo.game</strong> <em>（公開前に実際の開発者メールアドレスへ変更してください）</em></div>
+      </section>
+
+      <!-- KOREAN -->
+      <section id="lang-ko" class="lang-section">
+        <h2>1. 개요</h2>
+        <p><strong>Ultimate XO 3D</strong>(패키지명: <code>com.ultimatexo.game</code>)는 Android용 3D 전략 보드 게임입니다. 본 앱은 회원가입을 요구하지 않으며, 이름·이메일·전화번호 등 개인정보를 수집하거나 외부 서버에 저장하지 않습니다.</p>
+
+        <h2>2. 기기 내 로컬 저장 데이터</h2>
+        <p>ELO 레이팅, 대국 기록, 퍼즐 진행도, 3D 테마, 언어, 카메라 설정, 힌트 잔액 및 PRO 상태는 Android DataStore / Room을 통해 사용자 기기 내부에만 저장되며 앱 삭제 시 함께 제거됩니다.</p>
+
+        <h2>3. 광고 (Google AdMob 및 UMP 동의)</h2>
+        <p>무료 버전은 <strong>Google AdMob</strong>을 통해 배너, 전면 및 선택형 보상형 광고를 제공합니다. <strong>Ultimate XO PRO</strong> 잠금 해제 시 모든 광고가 제거됩니다. AdMob은 광고 제공 및 측정을 위해 광고 ID 및 진단 정보를 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고하세요.</p>
+
+        <h2>4. 인앱 결제 (Google Play Billing)</h2>
+        <p>모든 인앱 구매(PRO 영구 해제 및 AI 힌트 팩)는 <strong>Google Play</strong>를 통해서만 안전하게 처리됩니다. 오프라인 시 현지 참고 통화 표시를 위해 SIM 국가 코드를 기기 내에서만 참조할 수 있으며 외부로 전송하지 않습니다.</p>
+
+        <h2>5. 로컬 멀티플레이어 권한 (Nearby P2P / Wi-Fi)</h2>
+        <p>Bluetooth 및 Wi-Fi/근처 기기 권한은 로컬 대전에서 주변 상대를 검색하고 수 데이터를 직접 교환하는 용도로만 사용되며, GPS 위치 정보는 절대 수집하거나 전송하지 않습니다.</p>
+
+        <h2>6. 문의하기</h2>
+        <div class="badge">문의 이메일: <strong>support@ultimatexo.game</strong> <em>(출시 전 실제 개발자 이메일로 변경해 주세요)</em></div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Ultimate XO 3D &bull; All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(code, btn) {
+      document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById('lang-' + code);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+      document.documentElement.lang = code;
+    }
+    (function autoDetect() {
+      const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      const map = { en: 0, ru: 1, uk: 2, zh: 3, ja: 4, ko: 5 };
+      if (nav in map && nav !== 'en') {
+        const btns = document.querySelectorAll('.lang-btn');
+        setLang(nav, btns[map[nav]]);
+      }
+    })();
+  </script>
+</body>
+</html>
