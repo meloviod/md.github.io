@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zen Link 3D — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #080d18;
+      --card: rgba(16, 24, 43, 0.86);
+      --border: rgba(56, 232, 255, 0.22);
+      --cyan: #38e8ff;
+      --gold: #ffca58;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+      background: radial-gradient(circle at 50% 0%, #14223d 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 16px; margin-bottom: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      background: rgba(60, 224, 155, 0.16); color: #3ce09b;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.5px;
+    }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: 1px; }
+    .lang-bar { display: flex; flex-wrap: wrap; gap: 6px; }
+    .lang-btn {
+      background: rgba(255,255,255,0.06); color: var(--muted);
+      border: 1px solid rgba(255,255,255,0.12); border-radius: 10px;
+      padding: 6px 11px; font-size: 12px; font-weight: 700; cursor: pointer;
+      transition: all .15s ease;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: rgba(56, 232, 255, 0.18); color: var(--cyan); border-color: var(--cyan);
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 28px; backdrop-filter: blur(12px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+    }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
+    h2 { color: var(--cyan); font-size: 18px; margin: 22px 0 8px; }
+    p, li { color: #dbe5f4; font-size: 15px; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    .highlight {
+      background: rgba(56, 232, 255, 0.08); border-left: 3px solid var(--cyan);
+      padding: 12px 16px; border-radius: 0 12px 12px 0; margin: 16px 0;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div>
+          <h1>ZEN LINK 3D</h1>
+          <span class="badge" id="badge-text">100% AD-FREE · ZERO TRACKERS</span>
+        </div>
+      </div>
+      <div class="lang-bar">
+        <button class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('ru')">RU</button>
+        <button class="lang-btn" onclick="setLang('uk')">UK</button>
+        <button class="lang-btn" onclick="setLang('zh')">中文</button>
+        <button class="lang-btn" onclick="setLang('ko')">한국어</button>
+        <button class="lang-btn" onclick="setLang('ja')">日本語</button>
+        <button class="lang-btn" onclick="setLang('de')">DE</button>
+      </div>
+    </header>
+
+    <main class="card" id="policy-content"></main>
+
+    <footer>
+      &copy; 2026 Zen Link 3D (com.zenlink.game) · Support: <a href="mailto:support@zenlink3d.com">support@zenlink3d.com</a>
+    </footer>
+  </div>
+
+  <script>
+    const POLICIES = {
+      en: {
+        badge: "100% AD-FREE · ZERO AD TRACKERS",
+        html: `
+          <div class="meta"><strong>Privacy Policy</strong> · Effective Date: December 24, 2026 · Package: <code>com.zenlink.game</code></div>
+          <div class="highlight"><strong>Privacy-First Promise:</strong> Zen Link 3D contains <strong>zero third-party advertisements</strong>, zero ad-network SDKs, and zero cross-app behavioral tracking. We do not sell, rent, or trade your personal data.</div>
+          <h2>1. Information Stored Locally on Your Device</h2>
+          <p>Your puzzle progress (completed levels, star ratings, Daily Ritual streaks, Hint Crystal balance, chosen 3D theme, and audio/accessibility preferences) is stored locally on your device using Android Jetpack DataStore. If Android Auto Backup is enabled in your device settings, Google may back up this local app data to your personal Google Drive account under Google's Privacy Policy.</p>
+          <h2>2. In-App Purchases & Subscriptions (Google Play Billing)</h2>
+          <p>All optional purchases (Zen Pass subscriptions, Lifetime Founder unlock, 3D World Themes, and Hint Crystal packs) are processed securely by <strong>Google Play Billing</strong>. We never receive or store your credit card number, billing address, or payment credentials. Google shares only non-sensitive purchase entitlement tokens with the app to verify and restore your unlocked content.</p>
+          <h2>3. Analytics, Crash Diagnostics & Permissions</h2>
+          <ul>
+            <li><strong>Zero Ad IDs:</strong> Zen Link 3D does not collect or transmit Android Advertising IDs.</li>
+            <li><strong>Permissions:</strong> We request only <code>INTERNET</code> (for Google Play Billing verification) and <code>VIBRATE</code> (for optional tactile haptic feedback). We never access your camera, microphone, contacts, photos, or location.</li>
+            <li><strong>Crash Reports:</strong> If you opt in at the Android OS level, anonymized crash traces may be provided through Google Play Console to help us fix technical issues.</li>
+          </ul>
+          <h2>4. Children's Privacy (COPPA & GDPR-K)</h2>
+          <p>Zen Link 3D is suitable for all ages. Because we do not collect personal information, run ads, or require user accounts, no personal data from children under 13 (or 16 in the EEA) is knowingly collected.</p>
+          <h2>5. Your Rights & Data Deletion (GDPR / CCPA)</h2>
+          <p>Because your gameplay data lives strictly on your device, you have full control at any time:</p>
+          <ul>
+            <li>Clear all local game data via <em>Android Settings → Apps → Zen Link 3D → Storage → Clear Storage</em>, or uninstall the app.</li>
+            <li>Manage or cancel subscriptions anytime in the <strong>Google Play Store → Payments &amp; Subscriptions</strong>.</li>
+          </ul>
+          <h2>6. Contact Us</h2>
+          <p>Questions about privacy? Email us at <a href="mailto:support@zenlink3d.com">support@zenlink3d.com</a>.</p>
+        `
+      },
+      ru: {
+        badge: "100% БЕЗ РЕКЛАМЫ · БЕЗ ТРЕКЕРОВ",
+        html: `
+          <div class="meta"><strong>Политика конфиденциальности</strong> · Дата вступления в силу: 24 декабря 2026 г. · Пакет: <code>com.zenlink.game</code></div>
+          <div class="highlight"><strong>Принцип приватности:</strong> В Zen Link 3D <strong>нет сторонней рекламы</strong>, рекламных SDK и межприложенческого отслеживания. Мы не собираем, не продаём и не передаём ваши персональные данные.</div>
+          <h2>1. Локальное хранение игровых данных</h2>
+          <p>Прогресс уровней, звёзды, серия «Ритуала дня», баланс кристаллов подсказок, выбранная 3D-тема и настройки звука/доступности хранятся локально на вашем устройстве через Android DataStore. При включённом Android Auto Backup система может сохранять резервную копию на ваш личный Google Диск.</p>
+          <h2>2. Покупки и подписки (Google Play Billing)</h2>
+          <p>Все покупки (подписка Zen Pass, Набор Основателя, 3D-темы и наборы подсказок) обрабатываются напрямую через <strong>Google Play Billing</strong>. Мы не получаем и не храним номера банковских карт или платёжные реквизиты.</p>
+          <h2>3. Разрешения и аналитика</h2>
+          <ul>
+            <li>Приложение не использует рекламный идентификатор (Advertising ID).</li>
+            <li>Используются только минимальные разрешения: <code>INTERNET</code> (для проверки покупок Google Play) и <code>VIBRATE</code> (для тактильной отдачи). Доступ к камере, контактам, файлам и геолокации не запрашивается.</li>
+          </ul>
+          <h2>4. Конфиденциальность детей</h2>
+          <p>Игра подходит для всех возрастов и не собирает персональные данные детей или взрослых.</p>
+          <h2>5. Удаление данных и управление подпиской</h2>
+          <p>Вы можете удалить все локальные данные в любой момент через <em>Настройки Android → Приложения → Zen Link 3D → Хранилище → Очистить</em>. Управление подпиской доступно в приложении <strong>Google Play → Платежи и подписки</strong>.</p>
+          <h2>6. Контакты</h2>
+          <p>По вопросам конфиденциальности пишите на <a href="mailto:support@zenlink3d.com">support@zenlink3d.com</a>.</p>
+        `
+      },
+      uk: {
+        badge: "100% БЕЗ РЕКЛАМИ · БЕЗ ТРЕКЕРІВ",
+        html: `
+          <div class="meta"><strong>Політика конфіденційності</strong> · Дата набрання чинності: 24 грудня 2026 р. · Пакет: <code>com.zenlink.game</code></div>
+          <div class="highlight"><strong>Приватність передусім:</strong> Zen Link 3D не містить <strong>жодної реклами</strong>, рекламних SDK чи трекерів. Ми не збираємо й не продаємо ваші персональні дані.</div>
+          <h2>1. Локальні дані на пристрої</h2>
+          <p>Ігровий прогрес, зірки, серії «Ритуалу дня», кристали підказок і налаштування зберігаються виключно локально на вашому пристрої за допомогою Android DataStore.</p>
+          <h2>2. Покупки та підписки (Google Play Billing)</h2>
+          <p>Усі транзакції (Zen Pass, Набір Засновника, 3D-теми, підказки) захищено обробляються через <strong>Google Play Billing</strong>. Ми не маємо доступу до ваших банківських реквізитів.</p>
+          <h2>3. Дозволи та видалення даних</h2>
+          <p>Застосунок використовує лише <code>INTERNET</code> (для Google Play Billing) та <code>VIBRATE</code> (для вібровідгуку). Видалити дані можна в налаштуваннях Android або видаливши застосунок. Підпискою можна керувати у Google Play.</p>
+          <h2>4. Контакти</h2>
+          <p>Звертайтеся за адресою: <a href="mailto:support@zenlink3d.com">support@zenlink3d.com</a>.</p>
+        `
+      },
+      zh: {
+        badge: "100% 零广告 · 零追踪器",
+        html: `
+          <div class="meta"><strong>隐私政策</strong> · 生效日期：2026年12月24日 · 包名：<code>com.zenlink.game</code></div>
+          <div class="highlight"><strong>隐私优先承诺：</strong>Zen Link 3D <strong>不含任何第三方广告</strong>、广告 SDK 或跨应用追踪。我们绝不收集、出售或共享您的个人身份信息。</div>
+          <h2>1. 本地数据存储</h2>
+          <p>您的关卡进度、星级评价、每日禅仪连胜、提示水晶余额及主题/音效设置仅通过 Android DataStore 保存在您的设备本地。</p>
+          <h2>2. 应用内购买与订阅（Google Play 结算）</h2>
+          <p>所有付费内容（Zen Pass 会员、终身创始人版、3D 主题和提示水晶）均由 <strong>Google Play Billing</strong> 安全处理，我们不会接触或存储您的银行卡与支付信息。</p>
+          <h2>3. 权限与数据删除</h2>
+          <p>本应用仅使用 <code>INTERNET</code>（用于 Google Play 订单校验）与 <code>VIBRATE</code>（用于触觉反馈），绝不请求位置、相机或通讯录权限。您可随时在系统设置中清除应用数据，或在 Google Play 中管理订阅。</p>
+          <h2>4. 联系我们</h2>
+          <p>如有隐私相关疑问，请联系 <a href="mailto:support@zenlink3d.com">support@zenlink3d.com</a>。</p>
+        `
+      },
+      ko: {
+        badge: "100% 광고 없음 · 추적기 없음",
+        html: `
+          <div class="meta"><strong>개인정보 처리방침</strong> · 시행일: 2026년 12월 24일 · 패키지: <code>com.zenlink.game</code></div>
+          <div class="highlight"><strong>프라이버시 약속:</strong> Zen Link 3D에는 <strong>제3자 광고</strong>, 광고 SDK, 사용자 추적기가 전혀 포함되어 있지 않습니다. 개인정보를 수집하거나 판매하지 않습니다.</div>
+          <h2>1. 기기 내 로컬 저장</h2>
+          <p>퍼즐 진행도, 별점, 일일 리추얼 기록, 힌트 크리스털 잔액 및 테마 설정은 Android DataStore를 통해 사용자 기기에만 로컬로 저장됩니다.</p>
+          <h2>2. 인앱 결제 및 구독 (Google Play 결제)</h2>
+          <p>모든 결제(Zen Pass, 평생 파운더, 3D 테마, 힌트 패키지)는 <strong>Google Play Billing</strong>에서 안전하게 처리되며 당사는 카드 정보나 결제 수단에 접근하지 않습니다.</p>
+          <h2>3. 권한 및 데이터 삭제</h2>
+          <p>결제 확인을 위한 <code>INTERNET</code>과 햅틱용 <code>VIBRATE</code> 권한만 사용합니다. 기기 설정에서 언제든 로컬 데이터를 삭제하고 Google Play에서 구독을 관리할 수 있습니다.</p>
+          <h2>4. 문의</h2>
+          <p>문의사항: <a href="mailto:support@zenlink3d.com">support@zenlink3d.com</a></p>
+        `
+      },
+      ja: {
+        badge: "完全広告ゼロ · トラッカーなし",
+        html: `
+          <div class="meta"><strong>プライバシーポリシー</strong> · 発効日: 2026年12月24日 · パッケージ: <code>com.zenlink.game</code></div>
+          <div class="highlight"><strong>プライバシー最優先：</strong>Zen Link 3Dには<strong>サードパーティ広告</strong>、広告SDK、行動トラッキングが一切含まれていません。個人情報の収集・販売は行いません。</div>
+          <h2>1. 端末内ローカル保存</h2>
+          <p>パズル進捗、スター評価、今日の禅の連続記録、ヒント結晶残高、テーマ・音響設定は Android DataStore によりお客様の端末内にローカル保存されます。</p>
+          <h2>2. アプリ内課金・定期購入（Google Play Billing）</h2>
+          <p>すべての決済（Zen Pass、買い切りファウンダー版、3Dテーマ、ヒント結晶）は <strong>Google Play Billing</strong> により安全に処理され、当方がクレジットカード情報等を取得することはありません。</p>
+          <h2>3. 権限とデータ削除</h2>
+          <p>課金検証用の <code>INTERNET</code> と触覚フィードバック用の <code>VIBRATE</code> のみを使用します。端末のアプリ設定からいつでもデータを削除でき、定期購入は Google Play から管理できます。</p>
+          <h2>4. お問い合わせ</h2>
+          <p>お問い合わせ先：<a href="mailto:support@zenlink3d.com">support@zenlink3d.com</a></p>
+        `
+      },
+      de: {
+        badge: "100% WERBEFREI · KEIN TRACKING",
+        html: `
+          <div class="meta"><strong>Datenschutzerklärung</strong> · Stand: 24. Dezember 2026 · Paket: <code>com.zenlink.game</code></div>
+          <div class="highlight"><strong>Datenschutzversprechen:</strong> Zen Link 3D enthält <strong>keine Werbung</strong>, keine Werbe-SDKs und kein Tracking. Wir verkaufen oder teilen keinerlei personenbezogene Daten.</div>
+          <h2>1. Lokale Speicherung auf deinem Gerät</h2>
+          <p>Dein Spielfortschritt, Sterne, Tagesritual-Serien, Hinweiskristalle und Einstellungen werden ausschließlich lokal über Android DataStore auf deinem Gerät gespeichert.</p>
+          <h2>2. In-App-Käufe &amp; Abonnements (Google Play Billing)</h2>
+          <p>Alle Käufe (Zen Pass, Gründerpaket, 3D-Welten, Hinweiskristalle) werden sicher über <strong>Google Play Billing</strong> abgewickelt. Wir erhalten niemals Zahlungs- oder Kartendaten.</p>
+          <h2>3. Berechtigungen &amp; Datenlöschung (DSGVO)</h2>
+          <p>Es werden nur <code>INTERNET</code> (für Google Play Billing) und <code>VIBRATE</code> (für Haptik) genutzt. Du kannst lokale Daten jederzeit in den Android-App-Einstellungen löschen und Abos im Google Play Store verwalten.</p>
+          <h2>4. Kontakt</h2>
+          <p>Fragen zum Datenschutz: <a href="mailto:support@zenlink3d.com">support@zenlink3d.com</a></p>
+        `
+      }
+    };
+
+    function setLang(code) {
+      const p = POLICIES[code] || POLICIES.en;
+      document.documentElement.lang = code;
+      document.getElementById('badge-text').textContent = p.badge;
+      document.getElementById('policy-content').innerHTML = p.html;
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase().startsWith(code) ||
+          (code === 'zh' && btn.textContent === '中文') ||
+          (code === 'ko' && btn.textContent === '한국어') ||
+          (code === 'ja' && btn.textContent === '日本語'));
+      });
+    }
+    const navLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    setLang(POLICIES[navLang] ? navLang : 'en');
+  </script>
+</body>
+</html>
